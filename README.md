@@ -47,11 +47,13 @@ I enjoy learning new technologies, building practical projects, and understandin
   <tr>
     <td width="50%" valign="top">
       <h3>🗣️ <a href="https://github.com/rodrialmeida/Linguify">Linguify</a></h3>
+      <a href="https://github.com/rodrialmeida/Linguify"><img src="https://raw.githubusercontent.com/rodrialmeida/Linguify/main/docs/screenshots/10-dashboard-admin.png" width="100%" alt="Linguify administrator dashboard" /></a>
       <p>Desktop language-learning application built with Java Swing and MySQL. Includes student and administrator workflows, lesson management, authentication, and role-based permissions.</p>
       <p><sub>Java · Swing · MySQL · Maven · BCrypt · JUnit 5</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>♻️ <a href="https://github.com/rodrialmeida/recycling-game">Recycling Game</a></h3>
+      <a href="https://github.com/rodrialmeida/recycling-game"><img src="https://raw.githubusercontent.com/rodrialmeida/recycling-game/master/screenshots/final-score.png" width="100%" alt="Recycling Game final score screen" /></a>
       <p>Educational desktop game that promotes environmental awareness through interactive waste sorting, scoring, countdowns, and audio feedback.</p>
       <p><sub>Java · Swing · AWT · Java Sound API</sub></p>
     </td>
@@ -59,6 +61,7 @@ I enjoy learning new technologies, building practical projects, and understandin
   <tr>
     <td width="50%" valign="top">
       <h3>📊 <a href="https://github.com/rodrialmeida/Algoritmos-de-Ordenacao-C">Sorting Algorithms in C</a></h3>
+      <a href="https://github.com/rodrialmeida/Algoritmos-de-Ordenacao-C"><img src="https://raw.githubusercontent.com/rodrialmeida/Algoritmos-de-Ordenacao-C/main/graficos/tempo_aleatorio.png" width="100%" alt="Sorting algorithm runtime comparison chart" /></a>
       <p>Comparative study of Bubble Sort, Insertion Sort, and Quick Sort, measuring execution time, comparisons, and element moves across different input sizes and scenarios.</p>
       <p><sub>C11 · GCC · Python · Matplotlib</sub></p>
     </td>
@@ -66,6 +69,7 @@ I enjoy learning new technologies, building practical projects, and understandin
       <h3>🐍 <a href="https://github.com/rodrialmeida/Python-FIAP-Exercicios">Python FIAP Exercises</a></h3>
       <p>Coursework and practical exercises covering Python fundamentals, logical structures, functions, data structures, file handling, and JSON.</p>
       <p><sub>Python · JSON · File Handling</sub></p>
+      <p><img src="https://img.shields.io/badge/FIAP_Python_Development-80_hours-0A66C2?style=flat-square" alt="FIAP Python Development course, 80 hours" /></p>
     </td>
   </tr>
 </table>
