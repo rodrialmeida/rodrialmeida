@@ -94,11 +94,13 @@
 
 ### `> CONNECT.WITH.ME`
 
-[![Email](https://img.shields.io/badge/Email-rodrigoro9818%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rodrigoro9818@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-%40rodrigo_.almeidaa-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rodrigo_.almeidaa/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoalmeidadev/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rodrialmeida)
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/rodrigoalmeidadev/"><img src="assets/social/linkedin.svg" width="48" height="40" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:rodrigoro9818@gmail.com"><img src="assets/social/email.svg" width="48" height="40" alt="Send email" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/rodrigo_.almeidaa/"><img src="assets/social/instagram.svg" width="48" height="40" alt="Instagram" /></a>
+</p>
 ---
 
 <p align="center"><i>Always learning. Always building.</i></p>
