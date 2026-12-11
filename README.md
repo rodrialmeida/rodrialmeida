@@ -2,14 +2,6 @@
   <img src="assets/profile-header.svg" width="100%" alt="Rodrigo Almeida — Computer Science, Software Development, AI and Computer Vision" />
 </p>
 
-<p align="center">
-  <code>&gt; COMPUTER SCIENCE STUDENT</code>
-  &nbsp;·&nbsp;
-  <code>SOFTWARE DEVELOPMENT</code>
-  &nbsp;·&nbsp;
-  <code>AI / COMPUTER VISION</code>
-</p>
-
 ---
 
 ### `> ABOUT.ME`
@@ -80,32 +72,30 @@
 
 ---
 
-### `> GITHUB.STATS`
-
-<p align="center">
-  <a href="https://github.com/rodrialmeida">
-    <img height="165" src="https://github-stats-extended.vercel.app/api?username=rodrialmeida&show_icons=true&hide_border=true&theme=transparent" alt="Rodrigo's GitHub statistics" />
-  </a>
-  <a href="https://github.com/rodrialmeida">
-    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rodrialmeida&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Most used programming languages in Rodrigo's public repositories" />
-  </a>
-</p>
-
-<sub>Language statistics reflect code volume in public repositories and do not represent proficiency.</sub>
-
----
-
 ### `> AREAS.OF.INTEREST`
 
-- Artificial Intelligence
-- Computer Vision
-- Software Engineering
-- Algorithms and Problem Solving
+<table>
+  <tr>
+    <td width="62%" valign="middle">
+      <ul>
+        <li>Artificial Intelligence</li>
+        <li>Computer Vision</li>
+        <li>Software Engineering</li>
+        <li>Algorithms and Problem Solving</li>
+      </ul>
+    </td>
+    <td width="38%" align="center" valign="middle">
+      <img src="assets/interest-animation.svg" width="220" alt="Animated cyan laptop with orbiting digital network" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ### `> CONNECT.WITH.ME`
 
+[![Email](https://img.shields.io/badge/Email-rodrigoro9818%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rodrigoro9818@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-rodrigo__._almeidaa-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rodrigo_.almeidaa/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoalmeidadev/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rodrialmeida)
 
