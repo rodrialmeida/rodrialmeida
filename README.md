@@ -4,17 +4,17 @@
 
 I'm a Computer Science student at **Universidade Paulista (UNIP)**, interested in software development, artificial intelligence, and computer vision.
 
-I enjoy learning new technologies, building projects, and exploring how technology can solve real-world problems.
+I enjoy learning new technologies, building practical projects, and understanding how software works — from algorithms and data structures to desktop applications.
 
 ---
 
 ### About Me
 
 - 🎓 Computer Science student at UNIP
-- 💻 Interested in Software Development and Artificial Intelligence
-- 👁️ Exploring Computer Vision
-- 🌱 Continuously learning and building new projects
-- 🤖 Exploring AI-powered development tools
+- 💻 Interested in software development and problem solving
+- 👁️ Exploring Artificial Intelligence and Computer Vision
+- 🌱 Continuously learning through coursework and personal projects
+- 🤖 Using AI-assisted development tools such as GitHub Copilot and OpenAI Codex
 
 ### Tech Stack
 
@@ -31,11 +31,44 @@ I enjoy learning new technologies, building projects, and exploring how technolo
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
 **AI Development Tools**
 
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square&logo=openai&logoColor=white)
+
+---
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗣️ <a href="https://github.com/rodrialmeida/Linguify">Linguify</a></h3>
+      <p>Desktop language-learning application built with Java Swing and MySQL. Includes student and administrator workflows, lesson management, authentication, and role-based permissions.</p>
+      <p><sub>Java · Swing · MySQL · Maven · BCrypt · JUnit 5</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>♻️ <a href="https://github.com/rodrialmeida/recycling-game">Recycling Game</a></h3>
+      <p>Educational desktop game that promotes environmental awareness through interactive waste sorting, scoring, countdowns, and audio feedback.</p>
+      <p><sub>Java · Swing · AWT · Java Sound API</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/rodrialmeida/Algoritmos-de-Ordenacao-C">Sorting Algorithms in C</a></h3>
+      <p>Comparative study of Bubble Sort, Insertion Sort, and Quick Sort, measuring execution time, comparisons, and element moves across different input sizes and scenarios.</p>
+      <p><sub>C11 · GCC · Python · Matplotlib</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐍 <a href="https://github.com/rodrialmeida/Python-FIAP-Exercicios">Python FIAP Exercises</a></h3>
+      <p>Coursework and practical exercises covering Python fundamentals, logical structures, functions, data structures, file handling, and JSON.</p>
+      <p><sub>Python · JSON · File Handling</sub></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -44,7 +77,7 @@ I enjoy learning new technologies, building projects, and exploring how technolo
 - Artificial Intelligence
 - Computer Vision
 - Software Engineering
-- Problem Solving
+- Algorithms and Problem Solving
 
 ---
 
@@ -55,6 +88,4 @@ I enjoy learning new technologies, building projects, and exploring how technolo
 
 ---
 
-<p align="center">
-  <i>Always learning. Always building.</i>
-</p>
+<p align="center"><i>Always learning. Always building.</i></p>
