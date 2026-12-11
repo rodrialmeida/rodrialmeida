@@ -72,6 +72,21 @@ I enjoy learning new technologies, building practical projects, and understandin
 
 ---
 
+### GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/rodrialmeida">
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=rodrialmeida&show_icons=true&hide_border=true&theme=transparent" alt="Rodrigo's GitHub statistics" />
+  </a>
+  <a href="https://github.com/rodrialmeida">
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rodrialmeida&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Most used programming languages in Rodrigo's public repositories" />
+  </a>
+</p>
+
+<sub>Language statistics reflect code volume in public repositories and do not represent proficiency.</sub>
+
+---
+
 ### Areas of Interest
 
 - Artificial Intelligence
