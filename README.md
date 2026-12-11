@@ -1,14 +1,18 @@
-# Hi, I'm Rodrigo! 👋
+<p align="center">
+  <img src="assets/profile-header.svg" width="100%" alt="Rodrigo Almeida — Computer Science, Software Development, AI and Computer Vision" />
+</p>
 
-### Computer Science Student | Software Development | AI & Computer Vision
-
-I'm a Computer Science student at **Universidade Paulista (UNIP)**, interested in software development, artificial intelligence, and computer vision.
-
-I enjoy learning new technologies, building practical projects, and understanding how software works — from algorithms and data structures to desktop applications.
+<p align="center">
+  <code>&gt; COMPUTER SCIENCE STUDENT</code>
+  &nbsp;·&nbsp;
+  <code>SOFTWARE DEVELOPMENT</code>
+  &nbsp;·&nbsp;
+  <code>AI / COMPUTER VISION</code>
+</p>
 
 ---
 
-### About Me
+### `> ABOUT.ME`
 
 - 🎓 Computer Science student at UNIP
 - 💻 Interested in software development and problem solving
@@ -16,7 +20,7 @@ I enjoy learning new technologies, building practical projects, and understandin
 - 🌱 Continuously learning through coursework and personal projects
 - 🤖 Using AI-assisted development tools such as GitHub Copilot and OpenAI Codex
 
-### Tech Stack
+### `> TECH.STACK`
 
 **Programming Languages**
 
@@ -41,7 +45,7 @@ I enjoy learning new technologies, building practical projects, and understandin
 
 ---
 
-### Featured Projects
+### `> FEATURED.PROJECTS`
 
 <table>
   <tr>
@@ -53,7 +57,7 @@ I enjoy learning new technologies, building practical projects, and understandin
     </td>
     <td width="50%" valign="top">
       <h3>♻️ <a href="https://github.com/rodrialmeida/recycling-game">Recycling Game</a></h3>
-      <a href="https://github.com/rodrialmeida/recycling-game"><img src="https://raw.githubusercontent.com/rodrialmeida/recycling-game/master/screenshots/final-score.png" width="100%" alt="Recycling Game final score screen" /></a>
+      <a href="https://github.com/rodrialmeida/recycling-game"><img src="https://raw.githubusercontent.com/rodrialmeida/recycling-game/master/screenshots/gameplay.png" width="100%" alt="Recycling Game gameplay screen" /></a>
       <p>Educational desktop game that promotes environmental awareness through interactive waste sorting, scoring, countdowns, and audio feedback.</p>
       <p><sub>Java · Swing · AWT · Java Sound API</sub></p>
     </td>
@@ -76,7 +80,7 @@ I enjoy learning new technologies, building practical projects, and understandin
 
 ---
 
-### GitHub Stats
+### `> GITHUB.STATS`
 
 <p align="center">
   <a href="https://github.com/rodrialmeida">
@@ -91,7 +95,7 @@ I enjoy learning new technologies, building practical projects, and understandin
 
 ---
 
-### Areas of Interest
+### `> AREAS.OF.INTEREST`
 
 - Artificial Intelligence
 - Computer Vision
@@ -100,7 +104,7 @@ I enjoy learning new technologies, building practical projects, and understandin
 
 ---
 
-### Connect with Me
+### `> CONNECT.WITH.ME`
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoalmeidadev/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rodrialmeida)
