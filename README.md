@@ -95,7 +95,7 @@
 ### `> CONNECT.WITH.ME`
 
 [![Email](https://img.shields.io/badge/Email-rodrigoro9818%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rodrigoro9818@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-rodrigo__._almeidaa-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rodrigo_.almeidaa/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40rodrigo_.almeidaa-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rodrigo_.almeidaa/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodrigoalmeidadev/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rodrialmeida)
 
